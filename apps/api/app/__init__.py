@@ -1,0 +1,1 @@
+"""MacroCoach API package."""
